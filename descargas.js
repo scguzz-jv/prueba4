@@ -73,7 +73,7 @@
     function vistaColegios() {
         return '<h3 class="dl-titulo">\uD83D\uDCF2 Descargar App</h3>' +
             '<p class="dl-sub">\u00BFQu\u00E9 app quieres instalar?</p>' +
-            '<div class="dl-lista">' + opcion('little') + opcion('arboleda') + opcion('ambos') + '</div>';
+            '<div class="dl-lista">' + opcion('little') + opcion('arboleda') + '</div>';
     }
 
     function vistaPlataforma() {
