@@ -1,0 +1,27 @@
+{
+  "name": "Colegio Integral La Arboleda",
+  "short_name": "La Arboleda",
+  "description": "App oficial de Colegio Integral La Arboleda: niveles, calendario, modelo educativo, blog e inscripción 2027.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "es",
+  "background_color": "#DCECE2",
+  "theme_color": "#006A7A",
+  "icons": [
+    {
+      "src": "media/arb.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "media/arb.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
