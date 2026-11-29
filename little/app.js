@@ -106,7 +106,7 @@ const INSTITUTIONS_DATA = {
     seeds: {
         name: 'Little Seeds Montessori',
         titleHtml: LITTLE_SEEDS_TITLE_HTML,
-        logo: 'media/lit.png',
+        logo: 'media/cara.webp',
         kicker: 'Etapa Inicial • Semillero Montessori',
         motto: 'Inspirados en metodología Montessori',
         description: 'Un ambiente preparado con calidez, respeto y estimulación temprana para acompañar los primeros descubrimientos de tus hijos desde los 18 meses hasta los 6 años en Maternal 1 y 2, Nursery, Pre-kinder, Kinder y Preparatoria.',
